@@ -5,7 +5,7 @@
 Me chamo Lucas de Oliveira Coelho, tenho 25 anos e sou natural de Brasília. Sou uma pessoa criativa e apaixonada por números, com formação em publicidade e atualmente cursando uma Graduação em Ciências da Computação. Minha trajetória combina a criatividade da comunicação com um olhar analítico, onde busco inovações e soluções por meio do uso de dados. 
 
 <p align="left"> 
-    <a href="https://www.linkedin.com/in/lucas-coelho-3712381a8">
+    <a href="www.linkedin.com/in/lucasdeoliveiracoelho">
         <img 
             <img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank">
     </a>
